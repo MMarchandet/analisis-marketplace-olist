@@ -41,7 +41,7 @@ pip install -r requirements.txt
 python src/cargar_datos.py
 
 # 3. Corre una consulta
-duckdb data/olist.duckdb < sql/01_ventas_mensuales.sql
+python src/consultar.py sql/01_ventas_mensuales.sql
 ```
 
 ## Hallazgos
