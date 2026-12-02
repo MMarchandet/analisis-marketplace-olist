@@ -11,6 +11,8 @@ BASE = Path(__file__).resolve().parent.parent / "data" / "olist.duckdb"
 
 
 def main() -> None:
+    sys.stderr.reconfigure(encoding="utf-8")
+    sys.stdout.reconfigure(encoding="utf-8")  # la consola de Windows no muestra los bordes de las tablas
     if len(sys.argv) != 2:
         raise SystemExit("Uso: python src/consultar.py sql/<archivo>.sql")
     texto = Path(sys.argv[1]).read_text(encoding="utf-8")

@@ -2,6 +2,7 @@
 
 Uso:  python src/cargar_datos.py
 """
+import sys
 from pathlib import Path
 
 import duckdb
@@ -25,6 +26,8 @@ TABLAS = {
 
 
 def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     faltan = [archivo for archivo in TABLAS if not (CARPETA_CSV / archivo).exists()]
     if faltan:
         raise SystemExit("Faltan archivos en data/raw/ (ver data/README.md):\n  " + "\n  ".join(faltan))
