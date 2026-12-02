@@ -1,0 +1,12 @@
+-- 01. ¿Cómo evolucionan las ventas y los pedidos mes a mes?
+-- Resultado esperado: mes | pedidos | ingresos (precio + flete) | ticket promedio
+--
+-- Pistas:
+--   - Usa solo pedidos con order_status = 'delivered'.
+--   - Ingresos: suma de price + freight_value de order_items.
+--   - Para agrupar por mes: DATE_TRUNC('month', order_purchase_timestamp).
+--   - Ticket promedio = ingresos / pedidos distintos (COUNT(DISTINCT order_id)).
+--   - Revisa los primeros y últimos meses: tienen muy pocos datos. ¿Los excluirías?
+-- Tablas: orders, order_items
+
+-- Escribe tu consulta aquí:

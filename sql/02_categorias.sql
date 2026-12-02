@@ -1,0 +1,13 @@
+-- 02. ¿Qué categorías generan más ingresos y cuáles tienen peores reseñas?
+-- Resultado esperado: categoría (en inglés) | unidades | ingresos | % del total | reseña promedio
+--
+-- Pistas:
+--   - Une order_items -> products -> category_translation para el nombre en inglés.
+--   - El % del total se saca con una función de ventana:
+--       SUM(ingresos) OVER ()
+--   - La reseña está en reviews (review_score), unida por order_id.
+--     Cuidado: un pedido con varios productos repite la reseña. Calcula la reseña en una CTE aparte.
+--   - Ordena por ingresos y quédate con el top 15.
+-- Tablas: order_items, products, category_translation, reviews
+
+-- Escribe tu consulta aquí:

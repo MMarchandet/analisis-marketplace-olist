@@ -1,0 +1,11 @@
+-- 04. ¿Qué tan concentradas están las ventas en pocos vendedores? (Pareto 80/20)
+-- Resultado esperado: vendedor | ingresos | ranking | % acumulado de ingresos
+-- Y una respuesta: ¿qué % de vendedores genera el 80 % de los ingresos?
+--
+-- Pistas:
+--   - Ingresos por seller_id desde order_items.
+--   - Ranking: ROW_NUMBER() OVER (ORDER BY ingresos DESC).
+--   - % acumulado: SUM(ingresos) OVER (ORDER BY ingresos DESC) / SUM(ingresos) OVER ().
+-- Tablas: order_items, sellers
+
+-- Escribe tu consulta aquí:

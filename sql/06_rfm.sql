@@ -1,0 +1,12 @@
+-- 06. Segmentación de clientes RFM (Recencia, Frecuencia, Monto)
+-- Resultado esperado: customer_unique_id | recencia (días) | frecuencia (pedidos) | monto | puntajes R, F, M | segmento
+--
+-- Pistas:
+--   - Fecha de referencia: el día siguiente a la última compra del dataset.
+--   - Recencia = días desde la última compra del cliente hasta la fecha de referencia.
+--   - Puntajes de 1 a 5 con NTILE(5) OVER (ORDER BY ...). Ojo con el sentido: menos recencia = mejor.
+--   - Casi todos los clientes compran una sola vez; la F va a ser poco útil. Eso también es un hallazgo.
+--   - Segmentos sugeridos: Campeones, Leales, En riesgo, Perdidos, Nuevos (define tú las reglas).
+-- Tablas: orders, customers, payments
+
+-- Escribe tu consulta aquí:

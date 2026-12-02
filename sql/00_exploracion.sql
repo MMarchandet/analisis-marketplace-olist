@@ -1,0 +1,14 @@
+-- 00. Exploración: conocer las tablas antes de analizar
+-- Objetivo: saber cuántas filas tiene cada tabla, qué columnas hay y si hay nulos o duplicados.
+--
+-- Preguntas guía:
+--   a) ¿Cuántos pedidos hay en total y cuántos por estado (order_status)?
+--   b) ¿Entre qué fechas van las compras (order_purchase_timestamp)?
+--   c) ¿Cuántos clientes únicos hay? Ojo: customer_id cambia en cada pedido;
+--      el cliente real es customer_unique_id (tabla customers).
+--   d) ¿Cuántos pedidos entregados no tienen fecha de entrega (order_delivered_customer_date nulo)?
+--
+-- Pista: DESCRIBE orders;  y  SELECT ... GROUP BY order_status
+-- Tablas: orders, customers
+
+-- Escribe tus consultas aquí:

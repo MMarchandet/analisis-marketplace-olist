@@ -1,0 +1,13 @@
+-- 07. Retención por cohortes
+-- ¿Qué % de los clientes que compraron por primera vez en un mes vuelve a comprar en los meses siguientes?
+-- Resultado esperado: mes de la primera compra (cohorte) | meses después (0, 1, 2...) | clientes activos | % retención
+--
+-- Pistas:
+--   - Trabaja con customer_unique_id, no con customer_id.
+--   - CTE 1: primera compra de cada cliente (MIN de la fecha) -> cohorte.
+--   - CTE 2: todas las compras con su mes.
+--   - meses_despues = DATE_DIFF('month', cohorte, mes_compra).
+--   - % retención = clientes activos / clientes del mes 0 de esa cohorte.
+-- Tablas: orders, customers
+
+-- Escribe tu consulta aquí:

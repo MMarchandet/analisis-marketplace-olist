@@ -1,0 +1,12 @@
+-- 03. ¿Cuánto tardan las entregas y cómo afecta el retraso a la reseña?
+-- Parte A: días de entrega promedio y % de pedidos con retraso, por estado del cliente (customer_state).
+-- Parte B: reseña promedio de pedidos a tiempo vs. con retraso.
+--
+-- Pistas:
+--   - Días de entrega: DATE_DIFF('day', order_purchase_timestamp, order_delivered_customer_date).
+--   - Con retraso: order_delivered_customer_date > order_estimated_delivery_date.
+--   - % con retraso: AVG(CASE WHEN ... THEN 1 ELSE 0 END) * 100.
+--   - Usa una CTE para calcular las columnas por pedido y otra consulta para agrupar.
+-- Tablas: orders, customers, reviews
+
+-- Escribe tus consultas aquí:
